@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Vipin 👋</h1>
-<h3 align="center">Passionate IT Student | DSA (C++) Learner | Tech Explorer</h3>
+<h1 align="center">Hi, I'm Vipin Kumar 👋</h1>
+<h3 align="center">B.Tech IT @ YMCA | C++ & DSA | Learning Rust & Python | Building CampusCompass</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Vipin139&label=Profile%20Views&color=0e75b6&style=flat" alt="Vipin139" />
@@ -8,11 +8,11 @@
 ---
 
 ## 🚀 About Me
-- 🎓 IT Engineering student  
-- 💻 Learning **DSA in C++**, Python, and development  
-- ⚡ Working on building real-world projects  
-- 📚 Always curious & improving everyday  
-- 💬 Ask me about **C, C++, DSA, Python basics, and Linux**
+- 🎓 B.Tech IT student at **J.C. Bose University of Science and Technology, YMCA**
+- 💻 Practicing **DSA & Competitive Programming in C++** (Trees, Rerooting DP, Euler Tours, Fenwick Trees, Graphs)
+- 🦀 Currently exploring **Rust** and preparing for **Data Analysis using Python** & **GATE CS**
+- ⚡ Building real-world projects like **[CampusCompass](https://github.com/Vipin139/CampusCompass)**
+- 💬 Ask me about **C++, DSA, Tree DP, SQL, Python, and Linux**
 
 ---
 
@@ -22,15 +22,18 @@
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 **Tools & Platforms**
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/VS Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F1502F?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
 </p>
 
 ---
@@ -53,6 +56,12 @@
 
 ## 📫 Connect with Me
 <p>
+  <a href="https://leetcode.com/u/YOUR-LEETCODE-HANDLE" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://codeforces.com/profile/YOUR-CODEFORCES-HANDLE" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  </a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -61,5 +70,4 @@
 ---
 
 ### 💙 Thanks for visiting!  
-⭐ **Feel free to check out my repositories and leave a star!**
-
+⭐ *Always looking for an $O(N)$ solution — feel free to check out my repos
